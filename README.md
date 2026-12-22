@@ -1,0 +1,43 @@
+# Coding Journal
+
+Leo's notebook for everything coding: SSQRD, side projects, competitions, classes,
+experiments. One entry per coding session, written in Markdown so it diffs, searches and
+renders on GitHub, instead of a PDF per session.
+
+## How to add an entry
+
+1. Copy [`TEMPLATE.md`](TEMPLATE.md) to `entries/<year>/<YYYY-MM-DD>-<project>-<topic>.md`
+   (for example `entries/2026/2026-12-22-ssqrd-taste-profile.md`).
+2. Fill in what applies and delete the rest. Short entries are fine.
+3. Add a line to the index below, newest first.
+4. Commit and push: `git add -A && git commit -m "Journal: <date> <topic>" && git push`.
+
+Or ask Claude at the end of a session: "add today's session to my coding journal". The
+[`CLAUDE.md`](CLAUDE.md) here tells it how.
+
+## Layout
+
+| Path | What lives there |
+|---|---|
+| `entries/<year>/` | One Markdown file per session, named `YYYY-MM-DD-<project>-<topic>.md` |
+| `entries/<year>/originals/` | Older PDFs kept as they were, next to their Markdown version |
+| `TEMPLATE.md` | The skeleton for a new entry |
+
+## Projects
+
+Tag each entry with a project in its header. Current ones:
+
+- **ssqrd**: the SSQRD app, website, partner portal and infra
+- **personal**: side projects and experiments
+- **competitions**: hackathons and contests
+- **ta-job**: teaching-assistant work
+
+Add a project here when a new one starts.
+
+## Index
+
+Newest first.
+
+| Date | Project | Entry |
+|---|---|---|
+| 2026-12-14 | ssqrd | [December redesign and the second test round (app 1.4.6)](entries/2026/2026-12-14-ssqrd-dec-redesign.md) |
