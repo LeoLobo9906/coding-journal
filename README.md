@@ -40,5 +40,6 @@ Newest first.
 
 | Date | Project | Entry |
 |---|---|---|
+| 2026-12-22 | ssqrd | [Personalization (taste-1): a taste profile for every shopper](entries/2026/2026-12-22-ssqrd-taste-profile.md) |
 | 2026-12-20 | ssqrd | [Search parity, partner rules, the Holidays tab and Brand of the day (app 1.4.8 and 1.4.9)](entries/2026/2026-12-20-ssqrd-search-parity-holidays-1-4-9.md) |
 | 2026-12-14 | ssqrd | [December redesign and the second test round (app 1.4.6)](entries/2026/2026-12-14-ssqrd-dec-redesign.md) |
