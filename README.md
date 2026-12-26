@@ -44,4 +44,5 @@ Newest first.
 | 2026-12-22 | ssqrd | [Personalization (taste-1): a taste profile for every shopper](entries/2026/2026-12-22-ssqrd-taste-profile.md) |
 | 2026-12-20 | ssqrd | [Search parity, partner rules, the Holidays tab and Brand of the day (app 1.4.8 and 1.4.9)](entries/2026/2026-12-20-ssqrd-search-parity-holidays-1-4-9.md) |
 | 2026-12-14 | ssqrd | [December redesign and the second test round (app 1.4.6)](entries/2026/2026-12-14-ssqrd-dec-redesign.md) |
+| 2026-12-09 | ta-job | [CS1113 Fall 2026: all 13 labs, their autograders and the lab index](entries/2026/2026-12-09-ta-job-fall-2026-semester.md) |
 | 2026-12-04 | ta-job | [CS1113 Lab 13 redo (2D lists and list comprehensions) and the final review link](entries/2026/2026-12-04-ta-job-lab-13-and-final-review.md) |
